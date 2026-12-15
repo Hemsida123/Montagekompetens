@@ -1,0 +1,1 @@
+Montagekompetens – statisk webbplats. Publicera innehållet i dist/ på GitHub Pages, inklusive assets/ och alla sidmappar. Ingen installation eller byggning krävs. Kontaktformuläret förbereder mejlutkast; besökaren skickar själv. Preview är separat från kundens domän.

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-15",
+  "html_files": 32,
+  "content_and_404_pages": 31,
+  "legacy_pagination_alias": 1,
+  "projects": 17,
+  "browser_checks": 96,
+  "additional_checks": 12,
+  "widths": [
+    320,
+    390,
+    600,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "missing_images": [],
+  "javascript_errors": [],
+  "horizontal_overflow": [],
+  "menu_escape": "passed",
+  "mail_draft": "passed; recipient info@montagekompetens.se",
+  "email_sent": false,
+  "gallery_keyboard": "passed",
+  "unique_titles": true,
+  "unique_descriptions": true,
+  "json_ld": "valid JSON on31pages",
+  "local_links": "all resolved",
+  "sitemap": "all URLs resolve to local pages",
+  "ratings": "Hitta5.0/1 verified; no invented quote",
+  "performance": "responsive hero, local fonts, lazy-loaded WebP; no Lighthouse score claimed"
+}
